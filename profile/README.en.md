@@ -1,4 +1,7 @@
+![DKB Open Source Banner](../assets/261202_GitHub_Banner-Illustration_Open-Source_V2.png)
+
 [Deutsch](README.md) · [English](README.en.md)
+
 # Open Source. Building Together.
 
 Digital solutions are created together. Open-source projects make knowledge and software accessible and provide foundations that many people can build on. That is why we support open-source projects with donations.
