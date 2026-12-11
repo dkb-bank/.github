@@ -19,6 +19,10 @@ Hinter guter Open-Source-Software stehen Menschen und Communities, die Ideen tei
 - [The Linux Foundation](https://www.linuxfoundation.org/) und die [Cloud Native Computing Foundation (CNCF)](https://www.cncf.io/)
 - [OpenTofu](https://github.com/opentofu)
 
+## Sponsoring
+
+Wir sind Silver Sponsor der [Apache Software Foundation](https://www.apache.org/).
+
 ## Jobs
 
 ### Tech-Jobs bei der DKB
